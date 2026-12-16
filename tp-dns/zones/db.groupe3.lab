@@ -1,0 +1,28 @@
+$TTL 86400
+@       IN      SOA     ns1.groupe3.lab. admin.groupe3.lab. (
+                        2026121605 ; Serial (AAAAMMJJnn)
+                        3600       ; Refresh
+                        900        ; Retry
+                        604800     ; Expire
+                        86400 )    ; Negative cache TTL
+
+; Serveurs de noms de la zone
+@       IN      NS      ns1.groupe3.lab.
+@       IN      NS      ns2.groupe3.lab.
+
+; Serveur de messagerie
+@       IN      MX 10   srv-web.groupe3.lab.
+
+; Texte libre
+@       IN      TXT     "TP DNS groupe3 - Aissata et Makhtar"
+
+; Machines fixes
+ns1     IN      A       192.168.3.10
+ns2     IN      A       192.168.3.11
+dhcp    IN      A       192.168.3.5
+srv-web IN      A       192.168.3.20
+
+; Alias vers srv-web
+ssh     IN      CNAME   srv-web
+novnc   IN      CNAME   srv-web
+test    IN      A       192.168.3.50

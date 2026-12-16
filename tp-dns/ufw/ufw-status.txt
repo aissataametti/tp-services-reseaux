@@ -1,0 +1,16 @@
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), disabled (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    Anywhere                  
+53/udp                     ALLOW IN    192.168.3.0/24            
+53/tcp                     ALLOW IN    192.168.3.0/24            
+67/udp on zt6q3f2f7b       ALLOW IN    Anywhere                  
+9993/udp                   ALLOW IN    Anywhere                  
+22/tcp (v6)                ALLOW IN    Anywhere (v6)             
+67/udp (v6) on zt6q3f2f7b  ALLOW IN    Anywhere (v6)             
+9993/udp (v6)              ALLOW IN    Anywhere (v6)             
+
