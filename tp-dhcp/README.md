@@ -40,7 +40,7 @@ Je me connecte à MariaDB avec sudo mysql, puis je tape ces commandes.
 ```sql
 SET GLOBAL log_bin_trust_function_creators = 1;
 CREATE DATABASE kea;
-CREATE USER 'kea'@'localhost' IDENTIFIED BY 'passe123';
+CREATE USER 'kea'@'localhost' IDENTIFIED BY 'MOT_DE_PASSE';
 GRANT ALL ON kea.* TO 'kea'@'localhost';
 FLUSH PRIVILEGES;
 EXIT;
@@ -53,8 +53,8 @@ Chaque commande répond Query OK. La base kea et l'utilisateur kea existent.
 ## 3. Création des tables de Kea
 
 ```bash
-sudo kea-admin db-init mysql -u kea -p passe123 -n kea
-sudo kea-admin db-version mysql -u kea -p passe123 -n kea
+sudo kea-admin db-init mysql -u kea -p MOT_DE_PASSE -n kea
+sudo kea-admin db-version mysql -u kea -p MOT_DE_PASSE -n kea
 ```
 
 La première commande crée les tables. La deuxième affiche la version du schéma, qui est 14.0.
